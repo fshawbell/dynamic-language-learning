@@ -8,7 +8,10 @@ dependencies:
   - numpy
   - pandas
   - scipy
+  - spacy
+  - pathlib
   - pip
   - pip:
     - "setuptools<81"
     - unbabel-comet
+    - pylexique
